@@ -7,6 +7,13 @@
     <language>ja</language>
     
     <item>
+        <title>楽天証券のゼロコースで日経225先物ミニとブルベア投資信託を同日売買する際の実質コスト比較と、朝の板状況から見るスリッページ回避手順</title>
+        <link>https://chnmototmz.github.io/posts/finance/2026-12-28-%E6%A5%BD%E5%A4%A9%E8%A8%BC%E5%88%B8%E3%81%AE%E3%82%BC%E3%83%AD%E3%82%B3%E3%83%BC%E3%82%B9%E3%81%A7%E6%97%A5%E7%B5%8C225%E5%85%88%E7%89%A9%E3%83%9F%E3%83%8B%E3%81%A8%E3%83%96%E3%83%AB%E3%83%99%E3%82%A2%E6%8A%95%E8%B3%87%E4%BF%A1%E8%A8%97%E3%82%92%E5%90%8C%E6%97%A5%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AE%E5%AE%9F%E8%B3%AA%E3%82%B3%E3%82%B9%E3%83%88%E6%AF%94%E8%BC%83%E3%81%A8-%E6%9C%9D%E3%81%AE%E6%9D%BF%E7%8A%B6%E6%B3%81%E3%81%8B%E3%82%89%E8%A6%8B%E3%82%8B%E3%82%B9%E3%83%AA%E3%83%83%E3%83%9A.html</link>
+        <description><![CDATA[楽天証券のゼロコースで日経225先物ミニとブルベア投資信託を同日売買する際の実質コスト比較と、朝の板状況から見るスリッページ回避手順]]></description>
+        <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+        <guid>https://chnmototmz.github.io/posts/finance/2026-12-28-%E6%A5%BD%E5%A4%A9%E8%A8%BC%E5%88%B8%E3%81%AE%E3%82%BC%E3%83%AD%E3%82%B3%E3%83%BC%E3%82%B9%E3%81%A7%E6%97%A5%E7%B5%8C225%E5%85%88%E7%89%A9%E3%83%9F%E3%83%8B%E3%81%A8%E3%83%96%E3%83%AB%E3%83%99%E3%82%A2%E6%8A%95%E8%B3%87%E4%BF%A1%E8%A8%97%E3%82%92%E5%90%8C%E6%97%A5%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AE%E5%AE%9F%E8%B3%AA%E3%82%B3%E3%82%B9%E3%83%88%E6%AF%94%E8%BC%83%E3%81%A8-%E6%9C%9D%E3%81%AE%E6%9D%BF%E7%8A%B6%E6%B3%81%E3%81%8B%E3%82%89%E8%A6%8B%E3%82%8B%E3%82%B9%E3%83%AA%E3%83%83%E3%83%9A.html</guid>
+    </item>
+    <item>
         <title>AI WebアプリをStripeサブスクで売ると赤字になる？従量課金APIの原価構造とレート制限・決済設計</title>
         <link>https://chnmototmz.github.io/posts/tech/2026-12-28-AI-Web%E3%82%A2%E3%83%97%E3%83%AA%E3%82%92Stripe%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E3%81%A7%E5%A3%B2%E3%82%8B%E3%81%A8%E8%B5%A4%E5%AD%97%E3%81%AB%E3%81%AA%E3%82%8B-%E5%BE%93%E9%87%8F%E8%AA%B2%E9%87%91API%E3%81%AE%E5%8E%9F%E4%BE%A1%E6%A7%8B%E9%80%A0%E3%81%A8%E3%83%AC%E3%83%BC%E3%83%88%E5%88%B6%E9%99%90-%E6%B1%BA%E6%B8%88%E8%A8%AD%E8%A8%88.html</link>
         <description><![CDATA[<img src="https://b.blogmura.com/internet/generativeai/88_31.gif" /><br/>AI WebアプリをStripeサブスクで売ると赤字になる？従量課金APIの原価構造とレート制限・決済設計]]></description>
@@ -16,7 +23,7 @@
     <item>
         <title>関西ハイキングコミュニティ（管理人ブログ）: 関西の低山ハイクを快適にするULギアと基本装備の軽量化ガイド：40代・50代が膝や腰の負担を減らすパッキング術</title>
         <link>https://chnmototmz.github.io/posts/travel/2026-12-28-%E9%96%A2%E8%A5%BF%E3%83%8F%E3%82%A4%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E7%AE%A1%E7%90%86%E4%BA%BA%E3%83%96%E3%83%AD%E3%82%B0-%E9%96%A2%E8%A5%BF%E3%81%AE%E4%BD%8E%E5%B1%B1%E3%83%8F%E3%82%A4%E3%82%AF%E3%82%92%E5%BF%AB%E9%81%A9%E3%81%AB%E3%81%99%E3%82%8BUL%E3%82%AE%E3%82%A2%E3%81%A8%E5%9F%BA%E6%9C%AC%E8%A3%85%E5%82%99%E3%81%AE%E8%BB%BD%E9%87%8F%E5%8C%96%E3%82%AC%E3%82%A4%E3%83%89-40%E4%BB%A3-50%E4%BB%A3%E3%81%8C%E8%86%9D.html</link>
-        <description><![CDATA[関西ハイキングコミュニティ（管理人ブログ）: 関西の低山ハイクを快適にするULギアと基本装備の軽量化ガイド：40代・50代が膝や腰の負担を減らすパッキング術]]></description>
+        <description><![CDATA[<img src="https://b.blogmura.com/internet/generativeai/88_31.gif" /><br/>関西ハイキングコミュニティ（管理人ブログ）: 関西の低山ハイクを快適にするULギアと基本装備の軽量化ガイド：40代・50代が膝や腰の負担を減らすパッキング術]]></description>
         <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
         <guid>https://chnmototmz.github.io/posts/travel/2026-12-28-%E9%96%A2%E8%A5%BF%E3%83%8F%E3%82%A4%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E7%AE%A1%E7%90%86%E4%BA%BA%E3%83%96%E3%83%AD%E3%82%B0-%E9%96%A2%E8%A5%BF%E3%81%AE%E4%BD%8E%E5%B1%B1%E3%83%8F%E3%82%A4%E3%82%AF%E3%82%92%E5%BF%AB%E9%81%A9%E3%81%AB%E3%81%99%E3%82%8BUL%E3%82%AE%E3%82%A2%E3%81%A8%E5%9F%BA%E6%9C%AC%E8%A3%85%E5%82%99%E3%81%AE%E8%BB%BD%E9%87%8F%E5%8C%96%E3%82%AC%E3%82%A4%E3%83%89-40%E4%BB%A3-50%E4%BB%A3%E3%81%8C%E8%86%9D.html</guid>
     </item>
@@ -208,13 +215,6 @@
         <description><![CDATA[<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/ems-sports/cabinet/item/rainwear/mizuno-a2mg8a01new4.jpg?_ex=128x128" /><br/>朝晩の冷え込みがぐっと厳しくなってくると、そろそろ関西近郊の山々も本格的なシーズンを迎えるなと感じるんやわ。長年、関西の山を歩き続けていると、この時期の気候の変化がいかに油断ならないかを痛感させられる。観光三重の初心者からベテランまで楽しめる山遊び「鈴鹿セブンマウンテン」でも紹介されている通り、鈴鹿山系は魅力的な山が揃]]></description>
         <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
         <guid>https://chnmototmz.github.io/posts/travel/2026-11-22-%E9%96%A2%E8%A5%BF%E3%83%8F%E3%82%A4%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E7%AE%A1%E7%90%86%E4%BA%BA%E3%83%96%E3%83%AD%E3%82%B0-%E9%88%B4%E9%B9%BF%E3%82%BB%E3%83%96%E3%83%B3%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%86%E3%83%B3-%E7%A7%8B%E3%81%8B%E3%82%89%E5%88%9D%E5%86%AC%E3%81%AE%E6%B0%97%E8%B1%A1%E3%81%A8%E4%BD%8E%E4%BD%93%E6%B8%A9%E7%97%87%E3%83%AA%E3%82%B9%E3%82%AF%E3%81%B8%E3%81%AE%E5%82%99%E3%81%88.html</guid>
-    </item>
-    <item>
-        <title>創作hub：AIデジタルアート＆美学表現: Midjourney --chaos --weird パラメータ 同時指定時の潜在空間への影響と再現性検証</title>
-        <link>https://chnmototmz.github.io/posts/uncategorized/2026-11-22-%E5%89%B5%E4%BD%9Chub-AI%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%A2%E3%83%BC%E3%83%88%E7%BE%8E%E5%AD%A6%E8%A1%A8%E7%8F%BE-Midjourney-chaos-weird-%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF-%E5%90%8C%E6%99%82%E6%8C%87%E5%AE%9A%E6%99%82%E3%81%AE%E6%BD%9C%E5%9C%A8%E7%A9%BA%E9%96%93%E3%81%B8.html</link>
-        <description><![CDATA[<img src="https://chnmotoTmz.github.io/images/thumbnails/t_1795305258_hub-AI-Midjourney-ch.jpg" /><br/>創作hub：AIデジタルアート＆美学表現: Midjourney --chaos --weird パラメータ 同時指定時の潜在空間への影響と再現性検証]]></description>
-        <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-        <guid>https://chnmototmz.github.io/posts/uncategorized/2026-11-22-%E5%89%B5%E4%BD%9Chub-AI%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%A2%E3%83%BC%E3%83%88%E7%BE%8E%E5%AD%A6%E8%A1%A8%E7%8F%BE-Midjourney-chaos-weird-%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF-%E5%90%8C%E6%99%82%E6%8C%87%E5%AE%9A%E6%99%82%E3%81%AE%E6%BD%9C%E5%9C%A8%E7%A9%BA%E9%96%93%E3%81%B8.html</guid>
     </item>
 </channel>
 </rss>
